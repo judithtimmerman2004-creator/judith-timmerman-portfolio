@@ -22,6 +22,11 @@ a{color:inherit}img,video{display:block;max-width:100%}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
 .hand{font-family:"Caveat",cursive;font-weight:600}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@property --ps{syntax:"<number>";inherits:false;initial-value:1}
+.more{position:relative}
+.more.clamped{overflow:hidden;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.morebtn{font:inherit;font-weight:700;font-size:15px;background:none;border:0;padding:10px 0;min-height:44px;color:var(--coral);cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.sew .morebtn{color:#fff}
 </style>
 <script>try{const t=localStorage.getItem('jt-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
@@ -81,7 +86,7 @@ figcaption{font-size:14px;color:var(--soft);margin-top:8px}
 <section class="hero" id="top"><div class="wrap">
   <div>
     <h1>Hi,<br>ik ben<br>Judith<span>.</span></h1>
-    <p class="lead">Ik ben 22 en vierdejaarsstudent Communication &amp; Multimedia Design aan de Hogeschool Utrecht (HU). Ik bedenk campagnes, sta achter én voor de camera, ontwerp drukwerk en apps, en maak mijn eigen spullen. Nu zoek ik een <b>afstudeerstage</b>.</p>
+    <p class="lead">Ik ben <span data-age>22</span> en vierdejaarsstudent Communication &amp; Multimedia Design aan de Hogeschool Utrecht (HU). Ik bedenk campagnes, sta achter én voor de camera, ontwerp drukwerk en apps, en maak mijn eigen spullen. Nu zoek ik een <b>afstudeerstage</b>.</p>
     <ul class="tags"><li class="hot">Video &amp; social</li><li>Campagnes</li><li>Drukwerk</li><li>Logo-ontwerp</li><li>App-ontwerp</li><li>Zelf maken</li><li>Figma</li></ul>
   </div>
   <div class="reels">
@@ -98,7 +103,6 @@ figcaption{font-size:14px;color:var(--soft);margin-top:8px}
 .meet .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(24px,5vw,72px);align-items:center}
 .meet figure{margin:0;position:relative;isolation:isolate}
 .meet img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:22px}
-.meet figure::after{content:"";position:absolute;right:-14px;bottom:-14px;width:72px;height:88px;background:var(--coral);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;z-index:-1}
 .meet h2{font-size:clamp(34px,4.6vw,60px);margin-bottom:24px}
 .meet h2 span{color:var(--coral)}
 .meet p{font-size:clamp(17px,1.4vw,19px);max-width:36em;margin:0 0 1em}
@@ -106,13 +110,13 @@ figcaption{font-size:14px;color:var(--soft);margin-top:8px}
 .soc a{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:99px;border:1.5px solid var(--ink);text-decoration:none;font-weight:650;font-size:15px}
 .soc a:hover,.soc a:focus-visible{background:var(--blue);border-color:var(--blue);color:#fff;outline:none}
 .soc svg{width:18px;height:18px;flex:none}
-@media(max-width:760px){.meet .wrap{grid-template-columns:1fr}.meet figure{max-width:320px}}
+@media(max-width:760px){.meet .wrap{grid-template-columns:1fr}.meet figure{max-width:320px;width:100%;margin-inline:auto}}
 </style>
 <section class="meet" id="intro"><div class="wrap">
   <figure><img src="media/cv-foto.jpg" alt="Portret van Judith Timmerman" loading="lazy"></figure>
   <div>
     <h2>Even voorstellen<span>.</span></h2>
-    <p>Ik ben Judith, 22 jaar en ik woon in Apeldoorn. Ik ben graag onder de mensen en word blij van samen iets moois neerzetten, het liefst iets wat mensen raakt of aan het denken zet.</p>
+    <p>Ik ben Judith, <span data-age>22</span> jaar en ik woon in Apeldoorn. Ik ben graag onder de mensen en word blij van samen iets moois neerzetten, het liefst iets wat mensen raakt of aan het denken zet.</p>
     <p>Ik ben nieuwsgierig, sociaal en houd van afwisseling. Buiten mijn studie zit ik vaak achter de naaimachine, struin ik tweedehandswinkels af op zoek naar iets om te vermaken en werk ik in de horeca bij Paleis Het Loo. Daar heb ik geleerd dat een goede ervaring in de details zit.</p>
     <div class="soc">
       <a href="https://www.linkedin.com/in/judith-timmerman-5a3073223/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>LinkedIn</a>
@@ -178,8 +182,11 @@ p.body:last-child{margin:0}
 @media(max-width:760px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .grid figure{margin:0}
 .shot{border-radius:14px;overflow:hidden;background:var(--paper);cursor:zoom-in;border:0;padding:0;width:100%;display:block}
-.shot img{width:100%;height:auto;transition:transform .5s}
-.shot:hover img{transform:scale(1.03)}
+.shot img{width:100%;height:auto}
+.px{transform:translate3d(0,var(--py,0px),0) scale(var(--ps));--ps:1.1;transition:--ps .5s;will-change:transform}
+.shot:hover img.px{--ps:1.14}
+.pxw{overflow:hidden;border-radius:18px;display:block}
+.meet .pxw{border-radius:22px}
 .shot:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
 .quote{font-size:clamp(26px,3.4vw,44px);line-height:1.15;color:var(--coral);margin:clamp(20px,3vw,32px) 0 0;max-width:20em}
 .carousel2{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:clamp(20px,3vw,32px)}
@@ -409,11 +416,11 @@ p.body:last-child{margin:0}
 .sew .meta b{color:#fff;text-decoration:underline}
 .sew .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
 .sew h2{font-size:clamp(34px,4.3vw,60px)}
-.cta{display:inline-flex;align-items:center;gap:10px;margin-top:20px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;padding:14px 22px;border-radius:99px;min-height:48px}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:20px;background:#fff;color:#e8432f;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:99px;min-height:48px}
 .cta:hover,.cta:focus-visible{background:var(--blue);color:#fff;outline:none}
 .bags{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:14px;align-items:end}
 .sew img{border-radius:18px;width:100%;aspect-ratio:3/4;object-fit:cover}
-.bags img:last-child{transform:rotate(3deg);box-shadow:0 12px 30px rgba(0,0,0,.18);margin-bottom:24px}
+.bags>:last-child{transform:rotate(3deg);box-shadow:0 12px 30px rgba(0,0,0,.18);margin-bottom:24px}
 @media(max-width:760px){.sew .wrap{grid-template-columns:1fr}}
 </style>
 <section class="proj sew" id="kleding"><div class="wrap">
@@ -446,7 +453,7 @@ p.body:last-child{margin:0}
   <img src="media/judith-1.jpg" alt="Portret van Judith Timmerman" loading="lazy">
   <div>
     <h2>Maker, verteller, <span>verbinder</span>.</h2>
-    <p class="body">Ik ben 22, studeer Communication &amp; Multimedia Design aan de Hogeschool Utrecht en woon in Apeldoorn. Mijn stage bij Dorcas, een christelijke hulporganisatie, liep over in freelance werk: social media content, campagnes, drukwerk en eventbeleving.</p>
+    <p class="body">Ik ben <span data-age>22</span>, studeer Communication &amp; Multimedia Design aan de Hogeschool Utrecht en woon in Apeldoorn. Mijn stage bij Dorcas, een christelijke hulporganisatie, liep over in freelance werk: social media content, campagnes, drukwerk en eventbeleving.</p>
     <p class="body">Daar ontdekte ik waar mijn kracht zit. Ik vind het heerlijk om voor en achter de camera te staan en van een ‘saai’ filmpje iets te maken dat blijft hangen. Maar ik wil ook begrijpen <i>waarom</i> iets werkt, dus ik onderbouw mijn keuzes met onderzoek en data. Ergens tussen content creator en contentstrateeg in.</p>
     <p class="body">Mijn interesse is breed, en juist die afwisseling maakt het werk voor mij leuk: de ene dag een campagne, de andere dag een logo, een app of een video. Mijn afstudeeropdracht ligt daarom nog niet vast. Ik zoek graag samen naar een opdracht waar we allebei blij van worden.</p>
     <div class="tools"><span class="t1">Figma</span><span class="t2">CapCut</span><span class="t3">Canva</span><span class="t3">Adobe Creative Cloud</span><span class="t3">AI-tools</span></div>
@@ -532,7 +539,7 @@ footer small{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;m
     <div class="cvmain">
       <section>
         <h3>Over mij</h3>
-        <p class="intro">Ik ben Judith (22) uit Apeldoorn en studeer Communication &amp; Multimedia Design. Naast mijn studie ben ik graag met anderen en creatief bezig, zowel online als offline. Nu zoek ik een afstudeerstage.</p>
+        <p class="intro">Ik ben Judith (<span data-age>22</span>) uit Apeldoorn en studeer Communication &amp; Multimedia Design. Naast mijn studie ben ik graag met anderen en creatief bezig, zowel online als offline. Nu zoek ik een afstudeerstage.</p>
       </section>
       <section>
         <h3>Werkervaring</h3>
@@ -662,6 +669,55 @@ dialog::backdrop{background:rgba(10,10,12,.88)}
   sys.addEventListener('change', syncTheme);
   new MutationObserver(syncTheme).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
   syncTheme();
+
+  const age = (() => { const n = new Date(), y = n.getFullYear() - 2004; return (n.getMonth() < 4 || (n.getMonth() === 4 && n.getDate() < 12)) ? y - 1 : y; })();
+  document.querySelectorAll('[data-age]').forEach(el => { el.textContent = age; });
+
+  const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!rm) {
+    const pimgs = [...document.querySelectorAll('.shot img, .meet figure img, .bags img, .about .wrap > img')];
+    pimgs.forEach(img => {
+      if (!img.closest('.shot')) { const w = document.createElement('div'); w.className = 'pxw'; img.parentNode.insertBefore(w, img); w.appendChild(img); }
+      img.classList.add('px');
+    });
+    let tick = false;
+    const upd = () => {
+      tick = false; const vh = innerHeight;
+      pimgs.forEach(img => {
+        const r = img.parentElement.getBoundingClientRect();
+        if (r.bottom < -100 || r.top > vh + 100) return;
+        const p = ((r.top + r.height / 2) - vh / 2) / vh;
+        img.style.setProperty('--py', (-p * r.height * 0.08).toFixed(1) + 'px');
+      });
+    };
+    addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(upd); } }, { passive: true });
+    addEventListener('resize', upd); addEventListener('load', upd); upd();
+  }
+
+  const mq = matchMedia('(max-width: 760px)');
+  const blocks = [];
+  document.querySelectorAll('.phead > div:last-child, .meet .wrap > div, .about .wrap > div, .sew .wrap > div').forEach(box => {
+    const ps = [...box.children].filter(el => el.tagName === 'P' && !el.classList.contains('meta') && !el.classList.contains('quote'));
+    if (!ps.length) return;
+    const wrap = document.createElement('div'); wrap.className = 'more';
+    ps[0].before(wrap); ps.forEach(p => wrap.appendChild(p));
+    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'morebtn'; btn.hidden = true;
+    wrap.after(btn);
+    btn.addEventListener('click', () => {
+      const closed = !wrap.classList.contains('clamped');
+      wrap.classList.toggle('clamped', closed); wrap.style.maxHeight = closed ? wrap.dataset.mh : '';
+      btn.textContent = closed ? 'Lees meer' : 'Lees minder'; btn.setAttribute('aria-expanded', !closed);
+    });
+    blocks.push({ wrap, btn });
+  });
+  const setMore = () => blocks.forEach(({ wrap, btn }) => {
+    wrap.classList.remove('clamped'); wrap.style.maxHeight = '';
+    const lh = parseFloat(getComputedStyle(wrap.firstElementChild).lineHeight) || 26;
+    const long = mq.matches && wrap.scrollHeight > lh * 6.5;
+    btn.hidden = !long;
+    if (long) { wrap.dataset.mh = (lh * 5) + 'px'; wrap.classList.add('clamped'); wrap.style.maxHeight = wrap.dataset.mh; btn.textContent = 'Lees meer'; btn.setAttribute('aria-expanded', 'false'); }
+  });
+  mq.addEventListener('change', setMore); setMore();
 
   const vp = document.getElementById('vp'), vpv = vp.querySelector('video');
   const hover = matchMedia('(hover:hover) and (pointer:fine)').matches;
