@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Judith Timmerman — portfolio</title>
+<meta name="claude:search" content="Persoonlijke portfoliowebsite van een Communication and Multimedia Design-student, gemaakt om afstudeerstages te zoeken. Licht ontwerp met grote letters, koraalrode en blauwe accenten, video's die afspelen bij hover en projecten in social media campagnes, drukwerk, logo-ontwerp en zelfgemaakte kleding. Te vergelijken met de portfolio van een creatieve studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f8f7f4,#121214);--paper:light-dark(#ffffff,#1c1c20);--ink:light-dark(#18181b,#f2f1ee);--soft:light-dark(#62626b,#a9a9b2);--line:light-dark(#e3e1dc,#2c2c32);--coral:#ff5b4a;--blue:#2d5bff;--sky:light-dark(#dde6ff,#1d2647)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Archivo",system-ui,sans-serif;font-stretch:100%;overflow-x:clip}
+h1,h2,h3{font-stretch:125%;font-weight:850;line-height:1.02;margin:0;letter-spacing:-.02em}
+a{color:inherit}img,video{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.hand{font-family:"Caveat",cursive;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-weight:850;font-stretch:125%;text-decoration:none;font-size:18px;display:flex;align-items:center;gap:10px}
+.logo i{width:16px;height:20px;background:var(--coral);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;display:block}
+nav{display:flex;align-items:center;gap:clamp(12px,3vw,32px);font-size:15px}
+nav a{text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus-visible{border-color:var(--coral);outline:none}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#top"><i></i>Judith Timmerman</a>
+  <nav><a href="#werk">Werk</a><a href="#over" class="hide-s">Over mij</a><a href="#contact">Contact</a><button type="button" class="cvbtn" data-cv><b class="l">Bekijk mijn cv</b><b class="s">Mijn cv</b> <span aria-hidden="true">→</span></button></nav>
+</div></header>
+
+<style>
+.hero{padding:clamp(40px,7vw,96px) 0 clamp(48px,6vw,80px);position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(48px,8.4vw,112px);line-height:.92}
+.hero h1 span{color:var(--coral)}
+.hero p.lead{font-size:clamp(18px,1.6vw,21px);max-width:34em;margin:28px 0 0;color:var(--soft)}
+.hero p.lead b{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;list-style:none}
+.tags li{border:1.5px solid var(--ink);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:550}
+.tags li.hot{background:var(--blue);border-color:var(--blue);color:#fff}
+.cvrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:32px}
+.cvbtn{font:inherit;font-weight:700;font-size:15px;background:var(--coral);color:#fff;border:0;border-radius:99px;padding:10px 18px;min-height:44px;white-space:nowrap;cursor:pointer;display:inline-flex;gap:10px;align-items:center;transition:background .2s}
+.cvbtn:hover,.cvbtn:focus-visible{background:var(--blue);outline:none}
+.cvbtn span{transition:transform .2s}.cvbtn:hover span{transform:translateX(4px)}
+.cvbtn b{font-weight:inherit}.cvbtn .s{display:none}
+@media(max-width:600px){nav .hide-s{display:none}.cvbtn{padding:10px 14px;font-size:14px}.cvbtn span,.cvbtn .l{display:none}.cvbtn .s{display:inline}.logo{white-space:nowrap}}
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end}
+.reels figure{margin:0}
+.reels figure:nth-child(2){transform:translateY(-36px)}
+.egg-note{position:absolute;right:clamp(16px,4vw,48px);bottom:8px;font-size:24px;color:var(--coral);transform:rotate(-4deg)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.reels figure:nth-child(2){transform:none}.egg-note{position:static;display:block;text-align:right;padding:16px 16px 0;transform:none}}
+@media(max-width:520px){.logo{font-size:16px}.logo i{display:none}nav{gap:14px;font-size:14px}nav a[href="#over"]{white-space:nowrap}}
+/* shared video card */
+.vid{position:relative;border-radius:18px;overflow:hidden;background:#000;cursor:pointer;aspect-ratio:9/16}
+.vid.wide{aspect-ratio:16/9}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid button{position:absolute;inset:auto 10px 10px auto;width:44px;height:44px;border-radius:50%;border:0;background:var(--coral);color:#fff;font-size:15px;cursor:pointer;display:grid;place-items:center}
+.vid button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.vid.on button{background:var(--blue)}
+figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>Hoi,<br>ik ben<br>Judith<span>.</span></h1>
+    <p class="lead">Ik ben 22 en studeer Communication &amp; Multimedia Design. Ik bedenk campagnes, sta achter én voor de camera, ontwerp drukwerk en apps, en maak mijn eigen spullen. Nu zoek ik een <b>afstudeerstage</b>.</p>
+    <ul class="tags"><li class="hot">Video &amp; social</li><li>Campagnes</li><li>Drukwerk</li><li>Logo-ontwerp</li><li>App-ontwerp</li><li>Zelf maken</li><li>Figma</li></ul>
+  </div>
+  <div class="reels">
+    <figure><div class="vid" data-src="media/awk-boekje.mp4" data-poster="media/awk-boekje.jpg"></div><figcaption>Actie Waterkracht</figcaption></figure>
+    <figure><div class="vid" data-src="media/naaien.mp4" data-poster="media/naaien.jpg"></div><figcaption>Blouse tailleren</figcaption></figure>
+    <figure><div class="vid" data-src="media/mei-campagne.mp4" data-poster="media/mei-campagne.jpg"></div><figcaption>Meicampagne</figcaption></figure>
+  </div>
+</div>
+<span class="egg-note hand">ook bekend als “het meisje met het ei” ↓</span>
+</section>
+
+<style>
+.marquee{background:var(--coral);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font-stretch:125%;font-weight:800;font-size:clamp(20px,2.6vw,32px)}
+.marquee div{display:inline-block;animation:mq 38s linear infinite}
+.marquee span{margin:0 .6em}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="marquee" aria-hidden="true"><div>
+<span>Storytelling</span>✺<span>Straatinterviews</span>✺<span>Contentstrategie</span>✺<span>Drukwerk</span>✺<span>App-ontwerp</span>✺<span>Editen</span>✺<span>Logo-ontwerp</span>✺<span>Naaien</span>✺
+<span>Storytelling</span>✺<span>Straatinterviews</span>✺<span>Contentstrategie</span>✺<span>Drukwerk</span>✺<span>App-ontwerp</span>✺<span>Editen</span>✺<span>Logo-ontwerp</span>✺<span>Naaien</span>✺
+</div></div>
+
+<style>
+.index{padding:clamp(56px,8vw,104px) 0 24px}
+.index h2{font-size:clamp(36px,5vw,60px)}
+.index ol{list-style:none;padding:0;margin:32px 0 0;border-top:1.5px solid var(--ink)}
+.index li a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .25s,color .25s}
+.index li a strong{font-stretch:125%;font-weight:800;font-size:clamp(22px,3vw,38px);line-height:1.1}
+.index li a span{color:var(--soft);font-size:15px;text-align:right}
+.index li a:hover,.index li a:focus-visible{padding-left:14px;color:var(--coral);outline:none}
+@media(max-width:600px){.index li a{grid-template-columns:1fr}.index li a span{text-align:left}}
+</style>
+<section class="index" id="werk"><div class="wrap">
+  <h2>Geselecteerd werk</h2>
+  <ol>
+    <li><a href="#waterkracht"><strong>Actie Waterkracht</strong><span>Video · social media · 2026</span></a></li>
+    <li><a href="#meicampagne"><strong>Meicampagne</strong><span>Contentstrategie · video · 2026</span></a></li>
+    <li><a href="#psalmendag"><strong>Psalmendag</strong><span>Drie verhalen · posters op A1 · 2026</span></a></li>
+    <li><a href="#idop"><strong>Seen &amp; Valued</strong><span>Logo-ontwerp · IDOP · 2026</span></a></li>
+    <li><a href="#nalatenschap"><strong>Goed geregeld voor later</strong><span>Drukwerkset · nalatenschap · 2026</span></a></li>
+    <li><a href="#hr"><strong>HR-infographics</strong><span>Re-integratie · off-boarding · 2026</span></a></li>
+    <li><a href="#cyclus"><strong>Check M’n Fase</strong><span>App-ontwerp · UX · 2024</span></a></li>
+    <li><a href="#kleding"><strong>Zelfgemaakt</strong><span>Naaien · vermaken · 2024</span></a></li>
+  </ol>
+</div></section>
+
+<style>
+.proj{padding:clamp(56px,8vw,112px) 0;border-top:1px solid var(--line)}
+.proj.tint{background:var(--sky);border:0}
+.proj.dark{background:#141416;color:#f2f1ee;border:0}
+.proj.dark .meta,.proj.dark p.body,.proj.dark figcaption{color:#b9b9c2}
+.phead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);margin-bottom:clamp(32px,4vw,56px)}
+.phead h2{font-size:clamp(34px,4.3vw,60px);overflow-wrap:break-word;hyphens:auto;text-wrap:balance}
+.meta{font-size:15px;color:var(--soft);margin-top:16px}
+.meta b{color:var(--coral);font-weight:650}
+p.body{margin:0 0 1em;max-width:36em}
+p.body:last-child{margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:24px}
+.facts div{font-size:14px;color:var(--soft)}
+.facts strong{display:block;font-stretch:125%;font-weight:850;font-size:clamp(26px,3vw,36px);color:var(--coral);line-height:1.1}
+@media(max-width:820px){.phead{grid-template-columns:1fr}}
+.grid{display:grid;gap:clamp(12px,1.6vw,20px)}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:760px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grid figure{margin:0}
+.shot{border-radius:14px;overflow:hidden;background:var(--paper);cursor:zoom-in;border:0;padding:0;width:100%;display:block}
+.shot img{width:100%;height:auto;transition:transform .5s}
+.shot:hover img{transform:scale(1.03)}
+.shot:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.quote{font-size:clamp(26px,3.4vw,44px);line-height:1.15;color:var(--coral);margin:clamp(20px,3vw,32px) 0 0;max-width:20em}
+.carousel2{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:clamp(20px,3vw,32px)}
+#meicampagne .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+</style>
+
+<section class="proj" id="waterkracht"><div class="wrap">
+  <div class="phead">
+    <div><h2>Actie Waterkracht</h2><p class="meta"><b>Dorcas</b> · 2026 · social media · gefilmd en geëdit in CapCut</p></div>
+    <div>
+      <p class="body">Een actieweek om aandacht, acties en donaties op te halen voor waterprojecten in de projectlanden van Dorcas. Ik had draaidagen en maakte de reels: van script en opnames tot de edit.</p>
+      <p class="body">Voor de campagne maakte ik een hele reeks video's. Hieronder een selectie, in verschillende stijlen: een persoonlijk verhaal (Hannah), een uitlegvideo waarin ik zelf voor de camera sta met het actieboekje en -bandje, en een interview met de zwemclub De Waterratten.</p>
+    </div>
+  </div>
+  <div class="grid g3">
+    <figure><div class="vid" data-src="media/awk-hannah.mp4" data-poster="media/awk-hannah.jpg"></div><figcaption>Hannah vertelt waarom ze meedoet</figcaption></figure>
+    <figure><div class="vid" data-src="media/awk-boekje.mp4" data-poster="media/awk-boekje.jpg"></div><figcaption>Ikzelf met het boekje en bandje</figcaption></figure>
+    <figure><button class="shot" data-full="media/awk-post.jpg"><img src="media/awk-post.jpg" alt="Instagram-carrousel Actie Waterkracht: Hoe geven wij mensen toegang tot schoon water?" loading="lazy"></button><figcaption>Carrousel: hoe krijgen mensen toegang tot schoon water?</figcaption></figure>
+  </div>
+  <figure style="margin:clamp(12px,1.6vw,20px) 0 0"><div class="vid wide" data-src="media/awk-waterratten.mp4" data-poster="media/awk-waterratten.jpg"></div><figcaption>De Waterratten in gesprek</figcaption></figure>
+</div></section>
+
+<section class="proj tint" id="meicampagne"><div class="wrap">
+  <div class="phead">
+    <div><h2>Meicampagne</h2><p class="meta"><b>Dorcas</b> · 2026 · contentstrategie · CapCut en Figma</p>
+      <p class="quote hand">“het meisje met het ei”</p>
+      <div class="grid carousel2">
+        <figure><button class="shot" data-full="media/mei-carousel-1.jpg"><img src="media/mei-carousel-1.jpg" alt="Bedankcarrousel slide 1: Wij willen jullie bedanken, want..." loading="lazy"></button><figcaption>Bedankcarrousel</figcaption></figure>
+        <figure><button class="shot" data-full="media/mei-carousel-7.jpg"><img src="media/mei-carousel-7.jpg" alt="Bedankcarrousel laatste slide met kip en ei: ...en jullie maken dit mogelijk!" loading="lazy"></button><figcaption>…en het ei als afsluiter</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <p class="body">De meicampagne vertelde over gezinnen in Tanzania voor wie een kip en een ei het verschil maken tussen overleven en een leven opbouwen. Mijn opdracht: de mailing vertalen naar social media. Ik schreef een debriefing, deed gedragsonderzoek naar doneergedrag en zette een contentstrategie op van vijf posts verspreid over drie weken.</p>
+      <p class="body">Uit een grapje over een eitje kwam het idee om het ei letterlijk centraal te zetten: in elke video en post, en als microfoon tijdens de straatinterviews (“Wat was jouw droom als kind?”). Al snel stond ik bekend als het meisje met het ei.</p>
+      <p class="body">Met een A/B-testplan vergeleek ik Instagram en Facebook. De duidelijkste uitkomst: video's deden het veel beter dan statische posts.</p>
+    </div>
+  </div>
+  <div class="grid g3">
+    <figure><div class="vid" data-src="media/mei-campagne.mp4" data-poster="media/mei-campagne.jpg"></div><figcaption>Storytelling-video</figcaption></figure>
+    <figure><div class="vid" data-src="media/mei-dromen.mp4" data-poster="media/mei-dromen.jpg"></div><figcaption>Straatinterview: wat was jouw droom als kind?</figcaption></figure>
+    <figure><div class="vid" data-src="media/mei-interviews.mp4" data-poster="media/mei-interviews.jpg"></div><figcaption>Straatinterviews</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+.stories{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.stories button{font:inherit;font-weight:650;font-size:15px;padding:10px 18px;min-height:44px;border-radius:99px;border:1.5px solid #f2f1ee;background:transparent;color:#f2f1ee;cursor:pointer}
+.stories button[aria-selected=true]{background:var(--coral);border-color:var(--coral);color:#fff}
+.stories button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.story[hidden]{display:none}
+.board{margin:clamp(20px,3vw,32px) 0 0;max-width:260px}
+.board .vid{border-radius:14px}
+.story .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.story p.where{color:#b9b9c2;font-size:15px;margin:0 0 16px}
+</style>
+<section class="proj dark" id="psalmendag"><div class="wrap">
+  <div class="phead">
+    <div><h2>Psalmendag</h2><p class="meta"><b>Dorcas</b> · 2026 · Bovenkerk Kampen · A1-foamboards · Figma</p>
+      <figure class="board"><div class="vid" data-src="media/psalm-foamboards.mp4" data-poster="media/psalm-foamboards.jpg"></div><figcaption>De foamboards in de Bovenkerk</figcaption></figure>
+    </div>
+    <div>
+      <p class="body">Voor de Psalmendag in de Bovenkerk in Kampen stonden in de kerk drie verhalen van mensen die Dorcas helpt, elk verteld in drie posters op A1-foamboards. Eerst ontmoet je de persoon, dan de vraag waar diegene mee worstelt, en tot slot wat er veranderde, in hun eigen woorden.</p>
+      <p class="body">Daarnaast begon ik aan een groter concept: een route door de kerk, opgebouwd met het 5E-model, waarin bezoekers worden ondergedompeld in het werk van Dorcas. Door een tekort aan tijd en budget is dat bij een concept gebleven, maar wel een concept dat de organisatie later graag verder wil uitwerken.</p>
+    </div>
+  </div>
+  <div class="stories" role="tablist" aria-label="Verhalen">
+    <button role="tab" aria-selected="true" aria-controls="st-abou" id="tb-abou">Abou · Midden-Oosten</button>
+    <button role="tab" aria-selected="false" aria-controls="st-deborah" id="tb-deborah">Deborah · Afrika</button>
+    <button role="tab" aria-selected="false" aria-controls="st-erzsebet" id="tb-erzsebet">Erzsébet · Oost-Europa</button>
+  </div>
+  <div class="story" id="st-abou" role="tabpanel" aria-labelledby="tb-abou">
+    <p class="where">Abou vluchtte met zijn gezin uit Syrië, kwam terug en moest opnieuw vluchten.</p>
+    <div class="grid g3">
+      <figure><button class="shot" data-full="media/abou-1.jpg"><img src="media/abou-1.jpg" alt="Poster: Dit is Abou. Hij vluchtte, kwam terug en moest opnieuw vluchten." loading="lazy"></button><figcaption>1 · Dit is Abou</figcaption></figure>
+      <figure><button class="shot" data-full="media/abou-2.jpg"><img src="media/abou-2.jpg" alt="Poster: Wat eten de kinderen vanavond?" loading="lazy"></button><figcaption>2 · Wat eten de kinderen vanavond?</figcaption></figure>
+      <figure><button class="shot" data-full="media/abou-3.jpg"><img src="media/abou-3.jpg" alt="Poster: We willen nu alleen maar leven — Abou" loading="lazy"></button><figcaption>3 · ‘We willen nu alleen maar leven’</figcaption></figure>
+    </div>
+  </div>
+  <div class="story" id="st-deborah" role="tabpanel" aria-labelledby="tb-deborah" hidden>
+    <p class="where">Deborah liep in Zuid-Soedan soms uren voor water, tot er een waterpomp dicht bij huis kwam.</p>
+    <div class="grid g3">
+      <figure><button class="shot" data-full="media/psalm-4.jpg"><img src="media/psalm-4.jpg" alt="Poster: Dit is Deborah. Soms liep ze uren voor water, maar kwam ze met niets thuis." loading="lazy"></button><figcaption>1 · Dit is Deborah</figcaption></figure>
+      <figure><button class="shot" data-full="media/psalm-5.jpg"><img src="media/psalm-5.jpg" alt="Poster: Een pomp dichtbij, maar is dat genoeg?" loading="lazy"></button><figcaption>2 · Een pomp dichtbij, maar is dat genoeg?</figcaption></figure>
+      <figure><button class="shot" data-full="media/psalm-6.jpg"><img src="media/psalm-6.jpg" alt="Poster: Water halen kost nu minuten — Deborah" loading="lazy"></button><figcaption>3 · ‘Water halen kost nu minuten’</figcaption></figure>
+    </div>
+  </div>
+  <div class="story" id="st-erzsebet" role="tabpanel" aria-labelledby="tb-erzsebet" hidden>
+    <p class="where">Erzsébet (82) uit Roemenië zat elke dag alleen thuis, tot het ouderenproject haar weer onder de mensen bracht.</p>
+    <div class="grid g3">
+      <figure><button class="shot" data-full="media/psalm-7.jpg"><img src="media/psalm-7.jpg" alt="Poster: Dit is Erzsébet. Ze zat elke dag alleen thuis." loading="lazy"></button><figcaption>1 · Dit is Erzsébet</figcaption></figure>
+      <figure><button class="shot" data-full="media/psalm-8.jpg"><img src="media/psalm-8.jpg" alt="Poster: Erzsébet komt weer onder de mensen" loading="lazy"></button><figcaption>2 · Erzsébet komt weer onder de mensen</figcaption></figure>
+      <figure><button class="shot" data-full="media/psalm-9.jpg"><img src="media/psalm-9.jpg" alt="Poster: Ik voel de liefde om mij heen — Erzsébet" loading="lazy"></button><figcaption>3 · ‘Ik voel de liefde om mij heen’</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.process{list-style:none;padding:0;margin:0 0 clamp(28px,4vw,48px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.6vw,20px)}
+.process li{display:flex;flex-direction:column;gap:6px}
+.process b{font-stretch:125%;font-weight:800;font-size:18px;margin-top:6px}
+.process span{color:var(--soft);font-size:14px;line-height:1.45}
+.process .shot{aspect-ratio:4/3;background:#fff}.process .shot img{width:100%;height:100%;object-fit:contain}
+.pimgs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pimgs .shot{aspect-ratio:auto}
+.final{font-size:clamp(22px,2.4vw,30px);margin:0 0 16px}
+@media(max-width:760px){.process{grid-template-columns:1fr}}
+.logoband{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(12px,1.6vw,20px);margin-bottom:clamp(12px,1.6vw,20px)}
+.logobox{border-radius:14px;display:grid;place-items:center;padding:clamp(28px,5vw,64px);min-height:260px}
+.logobox.l{background:#fff}.logobox.d{background:#0e1a33}
+.logobox img{width:100%;max-width:420px}
+@media(max-width:760px){.logoband{grid-template-columns:1fr}}
+</style>
+<section class="proj" id="idop"><div class="wrap">
+  <div class="phead">
+    <div><h2>Seen &amp; Valued</h2><p class="meta"><b>Dorcas</b> · 2026 · logo en campagne · Figma</p></div>
+    <div>
+      <p class="body">Voor een nieuw evenement rond de Internationale Dag van Ouderen bedacht ik samen met collega's de naam en tagline: <b>Seen and Valued</b>, “Rights and dignity for older people”. We wilden geen stereotiepe goede-doelentoon, en zeker niets neerbuigends.</p>
+      <p class="body">Het logo ontwierp ik zelf. Vanuit schetsen werkte ik vier opties uit in de Dorcas-kleuren. Twee haalden de werkgroep Corporate Positioning: mijn favoriet, het oog, en het infinity-logo. De groep koos infinity, en dat werkte ik volledig uit voor uitnodigingen en posters.</p>
+    </div>
+  </div>
+  <ol class="process">
+    <li><button class="shot" data-full="media/idop-opties.jpg"><img src="media/idop-opties.jpg" alt="Vier logo-opties in Dorcas-kleuren" loading="lazy"></button><b>Vier opties</b><span>Uitgewerkt in de Dorcas-kleuren en besproken met collega's.</span></li>
+    <li><button class="shot" data-full="media/idop-oog.jpg"><img src="media/idop-oog.jpg" alt="Alternatief logo met een oog" loading="lazy"></button><b>Finalist: het oog</b><span>Mijn eigen favoriet. De werkgroep koos uiteindelijk het infinity-logo.</span></li>
+  </ol>
+  <h3 class="final">Gekozen: infinity</h3>
+  <div class="logoband">
+    <div class="logobox l"><img src="media/idop-logo-donker.svg" alt="Logo Seen & Valued op lichte achtergrond"></div>
+    <div class="logobox d"><img src="media/idop-logo-licht.svg" alt="Logo Seen & Valued op donkere achtergrond"></div>
+  </div>
+  <div class="grid g3">
+    <figure><button class="shot" data-full="media/idop-poster.jpg"><img src="media/idop-poster.jpg" alt="IDOP-poster met twee oudere vrouwen en het logo" loading="lazy"></button><figcaption>Poster</figcaption></figure>
+    <figure><button class="shot" data-full="media/idop-poster-2.jpg"><img src="media/idop-poster-2.jpg" alt="IDOP-poster met ouderen die een pakket openen" loading="lazy"></button><figcaption>Poster</figcaption></figure>
+    <figure><button class="shot" data-full="media/idop-invite.jpg"><img src="media/idop-invite.jpg" alt="Uitnodiging voor de International Day of Older Persons" loading="lazy"></button><figcaption>Uitnodiging</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="proj tint" id="nalatenschap"><div class="wrap">
+  <div class="phead">
+    <div><h2>Goed geregeld voor later</h2><p class="meta"><b>Dorcas</b> · 2026 · drukwerk · Figma</p></div>
+    <div>
+      <p class="body">Een complete set communicatiemiddelen voor een Dorcas-bijeenkomst over erfrecht en nalaten: flyer, uitnodigingskaart met antwoordkaart, poster, een beeldscherm voor de winkels en een Instagram-post.</p>
+      <p class="body">Een gevoelig onderwerp, dus ik koos voor warmte: een lachende vrouw, een handgeschreven accent en rustige, duidelijke informatie op de achterkant.</p>
+    </div>
+  </div>
+  <div class="grid g4">
+    <figure><button class="shot" data-full="media/nal-poster.jpg"><img src="media/nal-poster.jpg" alt="Poster Goed geregeld voor later" loading="lazy"></button><figcaption>Poster A4</figcaption></figure>
+    <figure><button class="shot" data-full="media/nal-flyer-voor.jpg"><img src="media/nal-flyer-voor.jpg" alt="Flyer voorkant" loading="lazy"></button><figcaption>Flyer voorkant</figcaption></figure>
+    <figure><button class="shot" data-full="media/nal-flyer-achter.jpg"><img src="media/nal-flyer-achter.jpg" alt="Flyer achterkant met programma" loading="lazy"></button><figcaption>Flyer achterkant</figcaption></figure>
+    <figure><button class="shot" data-full="media/nal-insta.jpg"><img src="media/nal-insta.jpg" alt="Instagram-post nalatenschap" loading="lazy"></button><figcaption>Instagram</figcaption></figure>
+  </div>
+  <div class="grid g3" style="margin-top:clamp(12px,1.6vw,20px)">
+    <figure><button class="shot" data-full="media/nal-uitnodiging-voor.jpg"><img src="media/nal-uitnodiging-voor.jpg" alt="Uitnodigingskaart voorkant" loading="lazy"></button><figcaption>Uitnodigingskaart</figcaption></figure>
+    <figure><button class="shot" data-full="media/nal-uitnodiging-achter.jpg"><img src="media/nal-uitnodiging-achter.jpg" alt="Uitnodigingskaart achterkant" loading="lazy"></button><figcaption>Uitnodigingskaart achterkant</figcaption></figure>
+    <figure><button class="shot" data-full="media/nal-scherm.jpg"><img src="media/nal-scherm.jpg" alt="Beeldscherm voor in de winkels" loading="lazy"></button><figcaption>Beeldscherm winkels</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="proj" id="hr"><div class="wrap">
+  <div class="phead">
+    <div><h2>HR-infographics</h2><p class="meta"><b>Dorcas</b> · 2026 · infographics · Figma</p></div>
+    <div>
+      <p class="body">Twee onepagers voor HR die een ingewikkeld traject stap voor stap laten zien. <b>Re-integratie</b> maakt de Wet verbetering Poortwachter begrijpelijk voor medewerkers die langdurig ziek zijn. <b>Off-boarding</b> laat per week zien wat een vertrekkende collega kan verwachten, van overdracht tot afscheid.</p>
+      <p class="body">Voor re-integratie bestond al een document, maar dat was twee pagina's lopende tekst: onoverzichtelijk en lastig te volgen voor iemand die ziek thuis zit. Ik analyseerde de inhoud, deed deskresearch en een inspiratieonderzoek, en zette alles om in één route in de onboarding-stijl van Dorcas.</p>
+    </div>
+  </div>
+  <h3 class="final">Re-integratie: voor en na</h3>
+  <div class="ba">
+    <figure><span class="tag">Voor</span><button class="shot" data-full="media/hr-voor.jpg"><img src="media/hr-voor.jpg" alt="Het oorspronkelijke document over re-integratie: twee pagina's lopende tekst" loading="lazy"></button><figcaption>Het oude document: twee pagina's tekst</figcaption></figure>
+    <div class="arrow" aria-hidden="true">→</div>
+    <figure><span class="tag hot">Na</span><button class="shot" data-full="media/hr-reintegratie.jpg"><img src="media/hr-reintegratie.jpg" alt="De nieuwe infographic re-integratie" loading="lazy"></button><figcaption>Eén visuele route, week voor week</figcaption></figure>
+  </div>
+  <div class="offb">
+    <figure><button class="shot" data-full="media/hr-offboarding.jpg"><img src="media/hr-offboarding.jpg" alt="Infographic off-boarding: jouw vertrek bij Dorcas" loading="lazy"></button></figure>
+    <div><h3 class="final">Off-boarding</h3><p class="body">Daarna maakte ik in dezelfde stijl een route voor collega's die vertrekken: per week wat er van je verwacht wordt en wat je van Dorcas kunt verwachten, van overdracht tot afscheid.</p></div>
+  </div>
+</div></section>
+
+<style>
+.cyc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(12px,1.6vw,20px);align-items:start}
+.cyc .phone{margin:0}
+.cyc .phone .vid{aspect-ratio:576/1112;border-radius:44px;background:#000;box-shadow:0 0 0 3px #2a2a2e,0 24px 50px rgba(20,20,40,.25)}
+.cyc .phone .vid button{inset:18px 18px auto auto}
+.cyc .side{display:grid;gap:clamp(12px,1.6vw,20px)}
+.principles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 clamp(28px,4vw,48px);padding:0;list-style:none}
+.principles li{background:var(--paper);border-radius:14px;padding:16px}
+.principles b{display:block;color:var(--blue);font-stretch:125%;font-weight:800;font-size:18px;margin-bottom:4px}
+.principles span{font-size:14px;color:var(--soft);line-height:1.45;display:block}
+@media(max-width:820px){.cyc{grid-template-columns:1fr}.cyc .phone{max-width:340px;margin:0 auto;width:100%}.principles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="proj tint" id="cyclus"><div class="wrap">
+  <div class="phead">
+    <div><h2>Check M’n Fase</h2><p class="meta"><b>Studieproject</b> · 2024 · app-ontwerp · Figma</p></div>
+    <div>
+      <p class="body">Het idee ontstond uit het onbegrip bij mannen over de cyclus van een vrouw: “ze wordt ongesteld en is dan chagrijnig”. Maar uit mijn interviews en deskresearch bleek dat ook (jonge) vrouwen zelf verrassend weinig weten over de verschillende fasen waar ze doorheen gaan.</p>
+      <p class="body">Check M’n Fase helpt jonge vrouwen om patronen te herkennen in hoe ze zich voelen per fase. Zo kun je je agenda bijvoorbeeld afstemmen op je cyclus: plan die ene spannende meeting niet in je luteale fase. Via schetsen en een getest papieren prototype werkte ik het uit tot een klikbaar prototype in Figma, met een dagelijkse check-in, uitleg per fase, een patroonoverzicht en een community.</p>
+      <p class="body">Het ontwerp is nog niet waar ik het zou willen hebben, maar in het concept geloof ik nog steeds.</p>
+    </div>
+  </div>
+  <ul class="principles">
+    <li><b>Regie</b><span>Niet alleen volgen, maar begrijpen en ermee werken.</span></li>
+    <li><b>Normaliseren</b><span>Schaamte doorbreken door er nuchter en open over te zijn.</span></li>
+    <li><b>Routine</b><span>Past in een druk dagritme, zonder informatie-overload.</span></li>
+    <li><b>Samenhang</b><span>Fysiek en mentaal welzijn horen bij elkaar.</span></li>
+  </ul>
+  <div class="cyc">
+    <figure class="phone"><div class="vid" data-src="media/cyclus-app.mp4" data-poster="media/cyclus-app.jpg"></div><figcaption>Klikbaar prototype in Figma</figcaption></figure>
+    <div class="side">
+      <figure><button class="shot" data-full="media/cyclus-figma.jpg"><img src="media/cyclus-figma.jpg" alt="Overzicht van het Figma-bestand met alle schermen van de app" loading="lazy"></button><figcaption>Het Figma-board met alle schermen</figcaption></figure>
+      <div class="grid" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+        <figure><button class="shot" data-full="media/cyclus-schetsen.jpg"><img src="media/cyclus-schetsen.jpg" alt="Schetsen van de app-schermen in een schetsboek" loading="lazy"></button><figcaption>Schetsen</figcaption></figure>
+        <figure><button class="shot" data-full="media/cyclus-papier.jpg"><img src="media/cyclus-papier.jpg" alt="Papieren prototype van de app, klaar om te testen" loading="lazy"></button><figcaption>Papieren prototype voor de test</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.ba{display:grid;grid-template-columns:minmax(0,1.15fr) auto minmax(0,1fr);gap:clamp(12px,2vw,28px);align-items:center}
+.ba figure{margin:0;position:relative}
+.ba .tag{position:absolute;z-index:2;top:12px;left:12px;background:var(--ink);color:var(--bg);font-weight:700;font-size:14px;padding:6px 14px;border-radius:99px}
+.ba .tag.hot{background:var(--coral);color:#fff}
+.ba .arrow{font-size:clamp(28px,4vw,48px);color:var(--coral);font-weight:800}
+.offb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:clamp(40px,6vw,72px)}
+.offb figure{margin:0;max-width:340px;justify-self:end}
+@media(max-width:760px){.ba,.offb{grid-template-columns:1fr}.ba .arrow{transform:rotate(90deg);justify-self:center}}
+.sew{background:var(--coral);color:#fff;border:0}
+.sew .meta,.sew p.body{color:#fff}
+.sew .meta b{color:#fff;text-decoration:underline}
+.sew .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.sew h2{font-size:clamp(34px,4.3vw,60px)}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:20px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;padding:14px 22px;border-radius:99px;min-height:48px}
+.cta:hover,.cta:focus-visible{background:var(--blue);color:#fff;outline:none}
+.bags{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:14px;align-items:end}
+.sew img{border-radius:18px;width:100%;aspect-ratio:3/4;object-fit:cover}
+.bags img:last-child{transform:rotate(3deg);box-shadow:0 12px 30px rgba(0,0,0,.18);margin-bottom:24px}
+@media(max-width:760px){.sew .wrap{grid-template-columns:1fr}}
+</style>
+<section class="proj sew" id="kleding"><div class="wrap">
+  <div>
+    <h2>Zelfgemaakt</h2>
+    <p class="meta"><b>Eigen werk</b> · 2024 · naaien en vermaken</p>
+    <p class="body">Naast mijn studie maak en vermaak ik mijn eigen kleding en tassen. Deze omkeerbare tas naaide ik zelf: buiten een zomers bloemetje, binnen een roze print, met een steekzakje en versterkte hengsels.</p>
+    <p class="body">Op Instagram laat ik zien hoe ik werk, zoals in een video waarin ik een blouse tailleer. Ontwerpen, maken en er een verhaal van maken: voor mij hoort dat bij elkaar.</p>
+    <a class="cta" id="insta" href="#kleding">Bekijk de video op Instagram ↗</a>
+  </div>
+  <div class="bags"><img src="media/tas-1.jpg" alt="Zelfgemaakte tas met oranje-gele bloemenprint en steekzakje" loading="lazy"><img src="media/tas-2.jpg" alt="Binnenkant van de omkeerbare tas met roze print" loading="lazy"></div>
+</div></section>
+
+<style>
+.about{padding:clamp(64px,9vw,120px) 0}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
+.about img{border-radius:18px;width:100%}
+.about h2{font-size:clamp(40px,6vw,76px);margin-bottom:28px}
+.about h2 span{color:var(--blue)}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:36px;border-top:1.5px solid var(--ink);padding-top:24px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.tools span{font-stretch:125%;font-weight:800;font-size:clamp(18px,2vw,24px);padding:10px 20px;border-radius:99px}
+.t1{background:var(--coral);color:#fff}.t2{background:var(--ink);color:var(--bg)}.t3{border:2px solid var(--blue);color:var(--blue)}
+.tnote{color:var(--soft);font-size:15px;margin:12px 0 0;max-width:36em}
+.skills h3{font-size:16px;font-stretch:100%;font-weight:750;margin-bottom:6px;letter-spacing:0}
+.skills p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}.skills{grid-template-columns:1fr}}
+</style>
+<section class="about" id="over"><div class="wrap">
+  <img src="media/judith-1.jpg" alt="Portret van Judith Timmerman" loading="lazy">
+  <div>
+    <h2>Maker, verteller, <span>verbinder</span>.</h2>
+    <p class="body">Ik ben 22, studeer Communication &amp; Multimedia Design aan de Hogeschool Utrecht en woon in Apeldoorn. Mijn stage bij Dorcas, een christelijke hulporganisatie, liep over in freelance werk: social media content, campagnes, drukwerk en eventbeleving.</p>
+    <p class="body">Daar ontdekte ik waar mijn kracht zit. Ik vind het heerlijk om voor en achter de camera te staan en van een ‘saai’ filmpje iets te maken dat blijft hangen. Maar ik wil ook begrijpen <i>waarom</i> iets werkt, dus ik onderbouw mijn keuzes met onderzoek en data. Ergens tussen content creator en contentstrateeg in.</p>
+    <p class="body">Mijn interesse is breed, en juist die afwisseling maakt het werk voor mij leuk: de ene dag een campagne, de andere dag een logo, een app of een video. Mijn afstudeeropdracht ligt daarom nog niet vast. Ik zoek graag samen naar een opdracht waar we allebei blij van worden.</p>
+    <div class="tools"><span class="t1">Figma</span><span class="t2">CapCut</span><span class="t3">Canva</span><span class="t3">Adobe Creative Cloud</span><span class="t3">AI-tools</span></div>
+    <p class="tnote">Figma is mijn basis: al het ontwerpwerk op deze site is erin gemaakt. Mijn video's monteer ik in CapCut. Ontwerpen kan ik ook in Canva en Adobe, waarvan ik bijna alle programma's ken. En ik ga graag mee met de tijd: ik zoek steeds vaker uit hoe ik AI slim en efficiënt in mijn werk kan inzetten.</p>
+    <div class="skills">
+      <div><h3>Video</h3><p>Scripts, filmen, straatinterviews en editen in CapCut</p></div>
+      <div><h3>Ontwerp</h3><p>Drukwerk, logo's, social posts, infographics en apps in Figma, Canva en Adobe</p></div>
+      <div><h3>Strategie</h3><p>Debriefings, contentplannen, gedragsonderzoek, A/B-tests, STDC-model</p></div>
+      <div><h3>Concept &amp; UX</h3><p>Interviews, schetsen en prototypes testen, met conceptdenken uit mijn specialisatie Immersive design</p></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--blue);color:#fff;padding:clamp(64px,9vw,120px) 0 32px}
+footer h2{font-size:clamp(44px,8vw,110px);line-height:.95}
+footer h2 span{color:#ffc9c2}
+footer .mail{display:inline-block;margin-top:28px;font-size:clamp(20px,2.4vw,30px);font-weight:700;color:#fff;text-underline-offset:6px}
+footer .mail:hover{color:#ffc9c2}
+footer .socials{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+footer .socials a{color:#fff;text-decoration:none;font-weight:700;border:2px solid #fff;border-radius:99px;padding:12px 22px;min-height:48px;display:inline-flex;align-items:center}
+footer .socials a:hover,footer .socials a:focus-visible{background:#fff;color:var(--blue);outline:none}
+footer small{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:clamp(56px,8vw,96px);padding-top:20px;border-top:1px solid rgba(255,255,255,.3);font-size:14px;opacity:.85}
+</style>
+<footer id="contact"><div class="wrap">
+  <h2>Op zoek naar een <span>afstudeerder</span>?</h2>
+  <p style="max-width:34em;margin:24px 0 0;font-size:18px">Mijn afstudeeropdracht ligt nog niet vast: ik zoek graag samen met jou naar een opdracht die ons allebei blij maakt. Ik hoor graag van je.</p>
+  <a class="mail" href="mailto:judith.timmerman2004@gmail.com">judith.timmerman2004@gmail.com</a>
+  <div class="socials"><a href="#cv" data-cv>Cv bekijken</a><a href="https://www.linkedin.com/in/judith-timmerman-5a3073223/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.instagram.com/judith_timmerman/" target="_blank" rel="noopener">Instagram ↗</a></div>
+  <small><span>Judith Timmerman · Apeldoorn</span><span>Communication &amp; Multimedia Design · Hogeschool Utrecht</span></small>
+</div></footer>
+
+<style>
+#cv{border:0;padding:0;width:min(1000px,94vw);max-width:none;max-height:94vh;border-radius:22px;background:var(--bg);color:var(--ink);overflow:auto}
+#cv::backdrop{background:rgba(10,10,14,.75)}
+.cvx{position:sticky;top:0;display:flex;justify-content:flex-end;padding:0 14px;z-index:3;height:0;overflow:visible}
+.cvx button{margin-top:14px;width:48px;height:48px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);font-size:22px;cursor:pointer}
+.cvx button:hover,.cvx button:focus-visible{background:var(--coral);color:#fff;outline:none}
+.cvp{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr)}
+.cvside{background:var(--blue);color:#fff;padding:clamp(28px,4vw,48px)}
+.cvside img{width:100%;border-radius:16px;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+.cvside{container-type:inline-size}
+.cvside h2{font-size:min(56px,13cqi);margin:24px 0 6px;line-height:.98;white-space:nowrap}
+.cvside h2 .w>span{color:#ffc9c2}
+.cvside .role{font-size:15px;opacity:.9;margin:0 0 24px}
+.cvside h3,.cvmain h3{font-size:13px;font-stretch:100%;font-weight:750;letter-spacing:0;margin:28px 0 10px;text-transform:none}
+.cvside h3{color:#ffc9c2}
+.cvside ul{list-style:none;padding:0;margin:0;font-size:15px;line-height:1.7}
+.cvside a{color:#fff;text-underline-offset:3px;overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips li{border:1.5px solid rgba(255,255,255,.7);border-radius:99px;padding:3px 11px;font-size:13px;line-height:1.5}
+.cvmain{padding:clamp(28px,4vw,48px)}
+.cvmain h3{color:var(--coral);font-size:15px;margin-top:0}
+.cvmain section{margin-bottom:28px}
+.cvmain p.intro{font-size:17px;margin:0}
+.job{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:4px 16px;padding:14px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:1.5px solid var(--ink)}
+.job time{font-size:13px;color:var(--soft);padding-top:3px;font-variant-numeric:tabular-nums}
+.job b{display:block;font-weight:750;font-size:16px;line-height:1.3}
+.job i{font-style:normal;color:var(--soft);font-size:14px}
+.job p{margin:6px 0 0;font-size:15px;line-height:1.5}
+.job.hot b{color:var(--blue)}
+@media(max-width:760px){.cvp{grid-template-columns:1fr}.cvside img{max-width:240px}.job{grid-template-columns:1fr}}
+</style>
+<dialog id="cv" aria-label="Cv van Judith Timmerman">
+  <div class="cvx"><button type="button" aria-label="Cv sluiten">×</button></div>
+  <div class="cvp">
+    <aside class="cvside">
+      <img src="media/cv-foto.jpg" alt="Portret van Judith Timmerman" loading="lazy">
+      <h2><span class="w">Judith</span><br><span class="w">Timmerman<span>.</span></span></h2>
+      <p class="role">Student Communication &amp; Multimedia Design · freelance designer</p>
+      <h3>Contact</h3>
+      <ul>
+        <li>Apeldoorn</li>
+        <li><a href="mailto:judith.timmerman2004@gmail.com">judith.timmerman2004@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/judith-timmerman-5a3073223/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.instagram.com/judith_timmerman/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+      <h3>Tools</h3>
+      <ul class="chips"><li>Figma</li><li>CapCut</li><li>Canva</li><li>Illustrator</li><li>Photoshop</li><li>InDesign</li><li>Premiere Pro</li><li>AI-tools</li></ul>
+      <h3>Sterk in</h3>
+      <ul class="chips"><li>Creatief</li><li>Design thinking</li><li>Storytelling</li><li>Sociaal</li><li>Oog voor esthetiek</li></ul>
+    </aside>
+    <div class="cvmain">
+      <section>
+        <h3>Over mij</h3>
+        <p class="intro">Ik ben Judith (22) uit Apeldoorn en studeer Communication &amp; Multimedia Design. Naast mijn studie ben ik graag met anderen en creatief bezig, zowel online als offline. Nu zoek ik een afstudeerstage.</p>
+      </section>
+      <section>
+        <h3>Werkervaring</h3>
+        <div class="job hot"><time>jun 2026 – nu</time><div><b>Freelance designer &amp; communicatie (zzp)</b><i>Dorcas</i><p>Social media content en video, campagnes, drukwerk, logo-ontwerp en eventbeleving.</p></div></div>
+        <div class="job hot"><time>feb – jun 2026</time><div><b>Stagiair communicatie</b><i>Dorcas</i><p>Contentstrategie en video voor de meicampagne en Actie Waterkracht, drukwerk en HR-infographics.</p></div></div>
+        <div class="job"><time>2025 – 2026</time><div><b>Horecamedewerker</b><i>Boostcafé (MrBoost)</i><p>Werkte in een klein team, zorgde voor een gastvrije sfeer en dacht mee over service, presentatie en beleving.</p></div></div>
+        <div class="job"><time>2021 – nu</time><div><b>Horecamedewerker</b><i>Paleis Het Loo</i><p>Bezoekers ontvangen en bedienen in een professionele omgeving, volgens vaste kwaliteitsnormen.</p></div></div>
+        <div class="job"><time>2019 – 2020</time><div><b>Horecamedewerker</b><i>La Cubanita</i><p>Snel schakelen en samenwerken in een groot team in een drukke werkomgeving.</p></div></div>
+      </section>
+      <section>
+        <h3>Opleiding</h3>
+        <div class="job"><time>2023 – nu</time><div><b>Communication &amp; Multimedia Design</b><i>Hogeschool Utrecht</i></div></div>
+        <div class="job"><time>2023</time><div><b>Traject</b><i>Evangelische Hogeschool</i></div></div>
+        <div class="job"><time>2016 – 2022</time><div><b>VWO</b><i>Christelijk Lyceum Apeldoorn</i></div></div>
+      </section>
+    </div>
+  </div>
+</dialog>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,1100px);max-height:92vh}
+dialog::backdrop{background:rgba(10,10,12,.88)}
+#lb img{max-height:88vh;width:auto;margin:auto;border-radius:10px}
+#lb button{position:fixed;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:var(--coral);color:#fff;font-size:22px;cursor:pointer}
+</style>
+<dialog id="lb"><button type="button" aria-label="Sluiten">×</button><img alt=""></dialog>
+
+<script>
+{
+  // Instagram link for the blouse video: paste the URL here
+  const INSTA = "https://www.instagram.com/reel/DbGXAqqH8Pn/";
+  const ig = document.getElementById('insta');
+  if (INSTA) { ig.href = INSTA; ig.target = "_blank"; ig.rel = "noopener"; } else { ig.style.display = "none"; }
+
+  const icon = (on) => on ? '❚❚' : '▶';
+  const vids = [...document.querySelectorAll('.vid')];
+  vids.forEach(box => {
+    const v = document.createElement('video');
+    v.src = box.dataset.src; v.poster = box.dataset.poster;
+    v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'none';
+    v.setAttribute('aria-label', box.nextElementSibling ? box.nextElementSibling.textContent : 'video');
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = icon(false); b.setAttribute('aria-label', 'Afspelen met geluid');
+    box.append(v, b);
+    const hover = matchMedia('(hover:hover)').matches;
+    if (hover) {
+      box.addEventListener('mouseenter', () => { if (!box.classList.contains('on')) v.play().catch(() => {}); });
+      box.addEventListener('mouseleave', () => { if (!box.classList.contains('on')) { v.pause(); } });
+    }
+    const toggle = (e) => {
+      e.stopPropagation();
+      const on = !box.classList.contains('on');
+      vids.forEach(o => { if (o !== box && o.classList.contains('on')) { o.classList.remove('on'); const ov = o.querySelector('video'); ov.muted = true; ov.pause(); o.querySelector('button').textContent = icon(false); } });
+      box.classList.toggle('on', on);
+      v.muted = !on;
+      if (on) { v.currentTime = hover ? v.currentTime : 0; v.play().catch(() => {}); } else { v.pause(); }
+      b.textContent = icon(on);
+      b.setAttribute('aria-label', on ? 'Pauzeren' : 'Afspelen met geluid');
+    };
+    b.addEventListener('click', toggle);
+    box.addEventListener('click', toggle);
+  });
+
+  const tabs = [...document.querySelectorAll('.stories [role=tab]')];
+  const pick = (t) => { tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; }); };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => pick(t));
+    t.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; pick(n); n.focus(); } });
+  });
+
+  const cv = document.getElementById('cv');
+  const fitName = () => {
+    const h = cv.querySelector('.cvside h2'), a = h.parentElement;
+    const cs = getComputedStyle(a), inner = a.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    if (inner <= 0) return;
+    h.style.fontSize = '100px';
+    const words = [...h.querySelectorAll('.w')];
+    const widest = Math.max(...words.map(w => w.getBoundingClientRect().width));
+    h.style.fontSize = Math.min(56, Math.floor(100 * inner / widest * 0.97)) + 'px';
+  };
+  const openCv = (e) => { if (e) e.preventDefault(); if (!cv.open) cv.showModal(); fitName(); };
+  addEventListener('resize', () => { if (cv.open) fitName(); });
+  if (document.fonts) document.fonts.ready.then(() => { if (cv.open) fitName(); });
+  document.querySelectorAll('[data-cv]').forEach(b => b.addEventListener('click', openCv));
+  cv.querySelector('.cvx button').addEventListener('click', () => cv.close());
+  cv.addEventListener('click', e => { if (e.target === cv) cv.close(); });
+  if (location.hash === '#cv') openCv();
+
+  const lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
+  document.querySelectorAll('.shot').forEach(s => s.addEventListener('click', () => {
+    const img = s.querySelector('img');
+    lbImg.src = s.dataset.full; lbImg.alt = img.alt;
+    lb.showModal();
+  }));
+  lb.addEventListener('click', () => lb.close());
+}
+</script>
+</body>
+</html>
